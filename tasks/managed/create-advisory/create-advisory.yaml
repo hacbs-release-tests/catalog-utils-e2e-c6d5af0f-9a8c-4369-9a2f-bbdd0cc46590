@@ -153,7 +153,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: create-advisory
-      image: quay.io/konflux-ci/release-service-utils@sha256:26b772928384de22a94b6bde27cc7f881e0c9c5cf9d16df0f816853158658999
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:cfbaa22862716860c822deba81c229053471de769675f496be4b06e39b6f4c74
       computeResources:
         limits:
           memory: 512Mi
